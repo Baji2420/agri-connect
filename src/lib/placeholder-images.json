@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "prod_1",
+      "description": "A jar of golden honey.",
+      "imageUrl": "https://images.unsplash.com/photo-1645871317023-00ca188755de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob25leSUyMGphcnxlbnwwfHx8fDE3NjQzNDQ2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "honey jar"
+    },
+    {
+      "id": "prod_2",
+      "description": "A jar of strawberry jam.",
+      "imageUrl": "https://images.unsplash.com/photo-1566804770468-867f6158bda5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHJhd2JlcnJ5JTIwamFtfGVufDB8fHx8MTc2NDQxOTYwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strawberry jam"
+    },
+    {
+      "id": "prod_3",
+      "description": "Handmade woven basket.",
+      "imageUrl": "https://images.unsplash.com/photo-1578678809626-a3741782f0b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b3ZlbiUyMGJhc2tldHxlbnwwfHx8fDE3NjQzMzYzMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woven basket"
+    },
+    {
+      "id": "prod_4",
+      "description": "A block of organic cheese.",
+      "imageUrl": "https://images.unsplash.com/photo-1751183295754-9cff9577a44e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hlZXNlJTIwYmxvY2t8ZW58MHx8fHwxNzY0MzM0Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheese block"
+    },
+    {
+      "id": "prod_5",
+      "description": "A bottle of cold-pressed olive oil.",
+      "imageUrl": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvbGl2ZSUyMG9pbHxlbnwwfHx8fDE3NjQzNzQ3MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "olive oil"
+    },
+    {
+      "id": "prod_6",
+      "description": "Dried mango slices in a bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1663018084454-86fd8150f950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkcmllZCUyMG1hbmdvfGVufDB8fHx8MTc2NDQxOTYwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dried mango"
+    },
+    {
+      "id": "prod_7",
+      "description": "A bag of freshly roasted coffee beans.",
+      "imageUrl": "https://images.unsplash.com/photo-1690983326555-8b8e27843a32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2ZmZWUlMjBiZWFuc3xlbnwwfHx8fDE3NjQzOTUxNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee beans"
+    },
+    {
+      "id": "prod_8",
+      "description": "A collection of handmade scented soaps.",
+      "imageUrl": "https://images.unsplash.com/photo-1612800083273-24ea5c80313d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kbWFkZSUyMHNvYXB8ZW58MHx8fHwxNzY0MzcwOTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handmade soap"
+    },
+    {
+      "id": "farmer_1",
+      "description": "Portrait of a female beekeeper.",
+      "imageUrl": "https://images.unsplash.com/photo-1557053910-d9eadeed1c58?q=80&w=1000&auto=format&fit=crop",
+      "imageHint": "female portrait"
+    },
+    {
+      "id": "farmer_2",
+      "description": "Portrait of a male farmer.",
+      "imageUrl": "https://images.unsplash.com/photo-1560253802-7c33debeeb80?q=80&w=1000&auto=format&fit=crop",
+      "imageHint": "male portrait"
+    },
+    {
+      "id": "farmer_3",
+      "description": "Portrait of a female artisan.",
+      "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1000&auto=format&fit=crop",
+      "imageHint": "female portrait"
+    }
+  ]
+}
